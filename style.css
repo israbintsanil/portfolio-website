@@ -1,0 +1,23 @@
+h1 {
+    text-align: center;
+    color: brown;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    text-align: left;
+}
+button {
+    font: 400;
+    
+    padding: 8px;
+    background-color: bisque;
+    border: 0cm;
+}
+.container {
+    width: 400px;
+    text-align: center;
+    margin: 20px auto;
+    border-radius: 10px;
+    border-color: brown;
+    padding: 20px;
+}
